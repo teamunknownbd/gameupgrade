@@ -1,0 +1,926 @@
+আমার বিদ্যমান HAUNTED lili গেমটি সম্পূর্ণ পরীক্ষা করে ভিডিওতে দেখা এবং Source Code-এ পাওয়া বর্তমান সমস্যাগুলো ঠিক করো।
+
+গুরুত্বপূর্ণ: আমি নতুন কোনো Feature চাই না। নতুন Game Mode, Ghost, Character, Room, Turret, Reward System বা অন্য কোনো নতুন System তৈরি করবে না। শুধু বর্তমানে থাকা জিনিসগুলোর সমস্যা সমাধান করবে।
+
+1. Main Menu Problems
+
+- Main Menu-এর Layout আরও পরিষ্কার ও গোছানো করো।
+- Button-এর Size, Spacing এবং Alignment ঠিক করো।
+- বিভিন্ন Menu Option-এর Visual Hierarchy ঠিক করো।
+- Text এবং Icon যেন পরিষ্কারভাবে দেখা যায়।
+- Menu-এর মধ্যে অপ্রয়োজনীয় Visual Clutter থাকলে ঠিক করো।
+- Background এবং Button-এর মধ্যে যথাযথ Contrast রাখো।
+
+2. Gameplay UI Problems
+
+- Gameplay HUD-এর Layout ঠিক করো।
+- Gold, Energy এবং অন্যান্য তথ্যের Display আরও পরিষ্কার করো।
+- HUD-এর মধ্যে কোনো Element একে অপরের সঙ্গে Overlap করলে ঠিক করো।
+- Countdown এবং Notification-এর Position ঠিক করো।
+- Ability Button-এর Size এবং Position ঠিক করো।
+- Health Bar এবং Upgrade Level আরও স্পষ্টভাবে দেখাও।
+- Gameplay চলাকালীন কোনো গুরুত্বপূর্ণ তথ্য যেন অন্য Panel দিয়ে ঢাকা না পড়ে।
+
+3. Upgrade Panel Problems
+
+- Upgrade Panel-এর অতিরিক্ত জায়গা নেওয়ার সমস্যা ঠিক করো।
+- Panel-এর Layout Compact এবং পরিষ্কার করো।
+- Upgrade Cost, Current Level এবং Upgrade Information সঠিকভাবে দেখাও।
+- Panel খোলা এবং বন্ধ করার সময় UI সমস্যা থাকলে ঠিক করো।
+- Upgrade করার পর প্রদর্শিত তথ্য সঠিকভাবে আপডেট হচ্ছে কি না পরীক্ষা করো।
+
+4. Tutorial Problems
+
+- একই Tutorial Message বারবার দেখানোর সমস্যা থাকলে ঠিক করো।
+- Tutorial Message-এর Position ঠিক করো।
+- Tutorial যেন Gameplay-এর গুরুত্বপূর্ণ অংশ ঢেকে না রাখে।
+- Tutorial-এর Step এবং Progression সঠিকভাবে কাজ করছে কি না পরীক্ষা করো।
+- সম্পন্ন Tutorial Step আবার অপ্রয়োজনীয়ভাবে দেখানো বন্ধ করো।
+
+5. Gameplay Logic Problems
+
+বর্তমান Gameplay Mechanics পরীক্ষা করে প্রয়োজনীয় Bug Fix করো।
+
+- Ghost Movement এবং Target Selection।
+- Ghost Attack এবং Damage Calculation।
+- Door Health এবং Damage।
+- Bed Income এবং Upgrade Calculation।
+- Turret Targeting এবং Shooting।
+- Enemy Health এবং Death।
+- Wave Progression।
+- Victory এবং Defeat Condition।
+
+ভুল Calculation, Duplicate Damage, Stuck Enemy, Incorrect Collision অথবা ভুল Target Selection থাকলে ঠিক করো।
+
+6. Shop Problems
+
+বর্তমান Shop-এর Design এবং Functionality ঠিক করো।
+
+- Item Preview আরও পরিষ্কার করো।
+- Item Name এবং Price-এর Alignment ঠিক করো।
+- Purchased এবং Equipped Status স্পষ্ট করো।
+- Skin Preview-এর সমস্যা থাকলে ঠিক করো।
+- Shop-এর Layout এবং Spacing ঠিক করো।
+- Purchase, Equip এবং Theme Selection-এর বিদ্যমান Functionality পরীক্ষা করো।
+- কেনা Item সঠিকভাবে Save হচ্ছে কি না নিশ্চিত করো।
+
+7. Victory Screen Problems
+
+- Victory Screen-এর Layout আরও সুন্দর ও পরিষ্কার করো।
+- Score এবং Statistics-এর Alignment ঠিক করো।
+- Text এবং Button-এর Spacing ঠিক করো।
+- Result Information যেন সহজে পড়া যায়।
+- Restart এবং Main Menu Button সঠিকভাবে কাজ করছে কি না পরীক্ষা করো।
+
+8. Graphics and Animation Problems
+
+- বিদ্যমান Animation-এর Lag বা Glitch ঠিক করো।
+- Button Animation Smooth করো।
+- Screen Transition-এর সমস্যা ঠিক করো।
+- Ghost এবং Turret Animation-এ Visual Error থাকলে ঠিক করো।
+- Particle Effects-এর কারণে Performance সমস্যা হলে তা Optimize করো।
+- অপ্রয়োজনীয় Animation বা Visual Effects থাকলে সেগুলো ঠিক করো।
+
+9. Save and Performance Problems
+
+- Existing Save System পরীক্ষা করো।
+- Game Restart করলে Progress ঠিক থাকছে কি না পরীক্ষা করো।
+- Currency এবং Purchased Items-এর Data Integrity নিশ্চিত করো।
+- Memory Leak এবং Unnecessary Processing থাকলে ঠিক করো।
+- Game Lag, FPS Drop এবং Crash-এর কারণ খুঁজে সমাধান করো।
+
+10. Final Testing
+
+সব পরিবর্তন শেষ হলে সম্পূর্ণ গেম পরীক্ষা করো।
+
+- কোনো Button কাজ না করলে ঠিক করো।
+- কোনো Text কেটে গেলে ঠিক করো।
+- কোনো UI Element Overlap করলে ঠিক করো।
+- কোনো Panel ভুলভাবে প্রদর্শিত হলে ঠিক করো।
+- কোনো Gameplay Logic ভুল থাকলে ঠিক করো।
+- কোনো Existing Feature কাজ করা বন্ধ করলে সেটি ঠিক করো।
+- Android Screen Size অনুযায়ী UI পরীক্ষা করো।
+
+STRICT INSTRUCTIONS
+
+1. নতুন কোনো Feature যোগ করবে না।
+2. নতুন কোনো Game Mode তৈরি করবে না।
+3. নতুন কোনো Character বা Ghost যোগ করবে না।
+4. নতুন কোনো System তৈরি করবে না।
+5. বিদ্যমান Game Design অকারণে পরিবর্তন করবে না।
+6. কোনো Existing Feature Remove করবে না।
+7. শুধু বাস্তবে পাওয়া সমস্যাগুলো ঠিক করবে।
+8. যেসব অংশে কোনো সমস্যা নেই সেগুলো অপরিবর্তিত রাখবে।
+9. বিদ্যমান Source Code এবং Project Structure বজায় রাখবে।
+10. প্রতিটি পরিবর্তনের পর নিশ্চিত করবে যে আগের Functionality ঠিক আছে।
+
+FINAL OBJECTIVE: HAUNTED lili-এর বর্তমান সব Bug, UI Error, Design Inconsistency, Gameplay Error এবং Performance Problem সমাধান করা। নতুন কিছু যোগ করা নয়, শুধু বর্তমান গেমটিকে ঠিক করা।
+
+You are a Senior Game Developer, Gameplay Programmer, Game Systems Architect, UI/UX Designer, and Quality Assurance Engineer.
+
+Your task is to implement the following 9 selected features into my existing game, HAUNTED lili.
+
+IMPORTANT: This is an existing game development project. Do not create a new game. Integrate all selected features into the existing game while preserving its original gameplay, visual identity, architecture, and existing functionality.
+
+Do not implement any feature outside the following selected list.
+
+1. BOSS BATTLE SYSTEM
+
+Implement a complete Boss Battle system.
+
+Requirements:
+
+- Introduce powerful Boss Ghost encounters at appropriate stages of gameplay.
+- Bosses must have significantly different health, damage, movement, and attack patterns compared to normal Ghosts.
+- Display a dedicated Boss Health Bar.
+- Show Boss Name and Boss Status.
+- Bosses must have unique attack animations.
+- Bosses should use different attack patterns instead of repeating the same attack.
+- Boss encounters should require strategic use of existing Beds, Doors, Turrets, and defensive mechanics.
+- Boss difficulty should increase appropriately with progression.
+- Boss defeat should trigger a satisfying victory effect.
+- Boss rewards must integrate with the existing reward and currency systems.
+- Boss encounters must work correctly with existing Victory and Defeat conditions.
+
+Boss battles must feel challenging but fair.
+
+2. ENDLESS SURVIVAL MODE
+
+Implement an Endless Survival mode using the existing gameplay mechanics.
+
+Requirements:
+
+- Players must survive as many waves as possible.
+- Enemy difficulty should progressively increase.
+- Ghost health, damage, speed, and attack difficulty should scale gradually.
+- Increase difficulty without creating impossible situations.
+- Maintain balanced resource and economy progression.
+- Display the current wave clearly.
+- Display the player's survival time.
+- Track the highest wave reached.
+- Save the player's best Endless Survival result.
+- Provide a proper End Game Results screen.
+- Ensure that Endless Mode does not interfere with existing Classic or other modes.
+
+The difficulty progression must be carefully balanced to keep the mode challenging over longer sessions.
+
+3. EMERGENCY REPAIR SYSTEM
+
+Implement an Emergency Repair mechanic using the existing Door and Defence systems.
+
+Requirements:
+
+- Provide an Emergency Repair action when the player's defence is under serious threat.
+- Allow players to repair damaged Doors quickly.
+- Display the repair cost before confirmation.
+- Deduct the correct amount of existing in-game currency.
+- Prevent repair when the player does not have sufficient currency.
+- Display repair progress or feedback.
+- Prevent repeated rapid activation from causing duplicate transactions.
+- Respect existing Door Health limits.
+- Do not allow repairs to exceed maximum Door Health.
+- Ensure the mechanic is properly balanced.
+
+The Emergency Repair interface must be compact and must not block important gameplay information.
+
+4. CHARACTER SELECTION SYSTEM
+
+Implement a Character Selection system.
+
+Requirements:
+
+- Create a dedicated Character Selection interface.
+- Display available characters with clear visual previews.
+- Show each character's name and description.
+- Give each character a distinct gameplay ability.
+- Display character statistics where applicable.
+- Clearly indicate Locked, Unlocked, Selected, and Equipped states.
+- Allow players to select characters they have unlocked.
+- Save the selected character.
+- Ensure the selected character appears correctly during gameplay.
+- Character abilities must have real gameplay effects.
+- Prevent locked characters from being selected.
+
+Character abilities should be balanced and should not make one character overwhelmingly stronger than the others.
+
+Preserve the existing character system wherever possible.
+
+5. SPECIAL GHOST ABILITIES
+
+Implement special abilities for Ghost enemies.
+
+Requirements:
+
+- Different Ghost types should have different abilities.
+- Ghost abilities must affect actual gameplay.
+- Ghosts may use abilities such as:
+  - Temporary Turret Disruption.
+  - Increased Movement Speed.
+  - Temporary Defensive Resistance.
+  - Special Door Damage.
+  - Support Effects for Nearby Ghosts.
+- Each ability must have a clear activation condition.
+- Use appropriate cooldowns and limitations.
+- Provide visual indicators when an ability is activated.
+- Give players enough visual information to understand dangerous Ghost abilities.
+- Ensure Ghost abilities interact correctly with existing Turrets, Doors, and defensive systems.
+- Avoid ability combinations that make the game unfair or impossible.
+
+Do not make all Ghosts behave identically.
+
+6. GHOST COLLECTION BOOK
+
+Implement a Ghost Collection Book.
+
+Requirements:
+
+- Create a dedicated Ghost Collection interface.
+- Display Ghosts discovered by the player.
+- Show Ghost Name, Appearance, Description, and Abilities.
+- Display Ghost Weaknesses when discovered through gameplay.
+- Show locked and undiscovered Ghost entries.
+- Track Ghost discovery progress.
+- Update the collection automatically when a new Ghost is encountered.
+- Preserve collection progress between sessions.
+- Use the existing Ghost designs and assets whenever possible.
+
+The interface should look like an in-game supernatural research archive, matching HAUNTED lili's horror atmosphere.
+
+Do not reveal undiscovered Ghost information prematurely.
+
+7. CHARACTER CUSTOMIZATION
+
+Implement Character Customization using the existing Skin and Shop systems.
+
+Requirements:
+
+- Provide a clear character customization interface.
+- Display character appearance previews.
+- Allow players to equip owned skins.
+- Clearly show purchased, locked, and equipped cosmetics.
+- Ensure selected cosmetics appear correctly during gameplay.
+- Save customization selections.
+- Prevent players from equipping items they do not own.
+- Maintain compatibility with the existing Shop and Currency systems.
+
+Character customization should be cosmetic and must not accidentally change character gameplay statistics.
+
+Do not create duplicate Shop or Skin systems.
+
+8. DAILY MISSION SYSTEM
+
+Implement a functional Daily Mission system.
+
+Requirements:
+
+- Display available daily missions.
+- Each mission must have a clear objective.
+- Track mission progress automatically during gameplay.
+- Display current progress and completion status.
+- Provide rewards using the existing currency and reward systems.
+- Allow rewards to be claimed only once.
+- Save mission progress and claim status.
+- Prevent duplicate reward claims.
+- Refresh missions according to a consistent daily reset schedule.
+- Handle application restarts correctly.
+- Display completed and claimed missions distinctly.
+
+Example mission objectives:
+
+- Defeat a certain number of Ghosts.
+- Survive a specified number of Waves.
+- Upgrade existing Doors.
+- Build existing Turrets.
+- Complete a Boss Battle.
+- Survive for a specified duration.
+
+Mission objectives must use actual gameplay events and real player progress.
+
+Do not use fake progress or automatically complete missions without satisfying their requirements.
+
+9. MATCH HISTORY SYSTEM
+
+Implement a Match History system.
+
+Requirements:
+
+- Record completed matches.
+- Display previous match results.
+- Show Game Mode.
+- Show Final Score.
+- Show Survival Time.
+- Show Highest Wave.
+- Show Ghosts Defeated.
+- Show Victory or Defeat Status.
+- Show relevant performance statistics.
+- Organize match records clearly.
+- Save match history between sessions.
+- Prevent duplicate records from being created for the same match.
+- Display an appropriate message when no match history exists.
+
+Match History must use actual match data, not sample or fabricated statistics.
+
+10. UI/UX INTEGRATION
+
+All 9 features must follow the existing HAUNTED lili visual identity.
+
+Design requirements:
+
+- Maintain a consistent horror-themed visual language.
+- Use clean, readable typography.
+- Maintain consistent button styles.
+- Use proper spacing and alignment.
+- Avoid overcrowded interfaces.
+- Use smooth and lightweight animations.
+- Ensure mobile-friendly layouts.
+- Prevent text overflow and UI overlap.
+- Make all new interfaces accessible from appropriate existing game screens.
+- Ensure every button and interaction works correctly.
+
+New screens must look like natural parts of the existing game, not separate or unrelated applications.
+
+11. DATA STORAGE AND SYSTEM INTEGRATION
+
+All selected features must integrate with the existing data and gameplay architecture.
+
+Ensure that:
+
+- Character selection persists.
+- Character customization persists.
+- Ghost collection progress persists.
+- Daily mission progress persists.
+- Mission rewards cannot be claimed multiple times.
+- Match history persists.
+- Endless Survival records persist.
+- Boss progression is recorded correctly where applicable.
+- Existing player data remains compatible.
+
+Use the existing storage system and architecture. Do not introduce an unnecessary backend or external service.
+
+If the game is offline, these features must work with the existing offline data storage approach.
+
+12. GAME BALANCING
+
+Ensure that all selected features work together without breaking the existing game balance.
+
+Specifically test:
+
+- Boss difficulty.
+- Endless Survival difficulty progression.
+- Emergency Repair costs.
+- Character ability balance.
+- Ghost ability strength.
+- Daily Mission requirements.
+- Existing currency economy.
+- Reward calculations.
+
+Avoid making the game too easy or impossibly difficult.
+
+13. FINAL TESTING
+
+After implementation, thoroughly test all nine features.
+
+Verify:
+
+1. Boss Battle starts and ends correctly.
+2. Endless Survival waves progress correctly.
+3. Emergency Repair restores the correct amount of Door Health.
+4. Character Selection works and saves correctly.
+5. Ghost abilities activate and affect gameplay correctly.
+6. Ghost Collection updates correctly.
+7. Character Customization works with existing skins.
+8. Daily Missions track progress and reward correctly.
+9. Match History records actual completed matches.
+
+Also verify that all existing game modes and systems continue working.
+
+Fix any crashes, broken buttons, incorrect calculations, UI errors, save problems, or gameplay conflicts caused by the implementation.
+
+14. STRICT DEVELOPMENT RULES
+
+These instructions are mandatory:
+
+- Do not rebuild the game from scratch.
+- Do not remove existing functionality.
+- Do not redesign unrelated game systems.
+- Do not add features outside the nine selected features.
+- Do not add Multiplayer.
+- Do not add Season Pass.
+- Do not add Leaderboard.
+- Do not add additional Game Modes beyond the selected Endless Survival and Boss Battle functionality.
+- Do not create duplicate systems.
+- Do not use placeholder buttons.
+- Do not use fake data.
+- Do not leave incomplete functionality.
+- Do not break existing game saves.
+- Preserve the current game architecture.
+- Implement actual working functionality, not just visual mockups.
+
+FINAL OBJECTIVE
+
+Transform HAUNTED lili by successfully integrating these nine selected features:
+
+1. Boss Battle
+2. Endless Survival
+3. Emergency Repair
+4. Character Selection
+5. Special Ghost Abilities
+6. Ghost Collection Book
+7. Character Customization
+8. Daily Mission System
+9. Match History
+
+Every feature must be functional, properly integrated, visually polished, balanced, and thoroughly tested.
+
+Before finishing, provide an implementation report explaining which features were successfully implemented, which existing files were modified, which tests passed, and whether the final build was successful.
+
+Do not claim that something works unless it has actually been implemented and tested.
+
+Act as a Senior Game UI/UX Designer, Professional Mobile Game Interface Designer, Visual Designer, and Frontend/Game UI Developer.
+
+Your task is to completely upgrade and polish the user interface and user experience of my existing game, HAUNTED lili.
+
+This is an existing Horror Tower Defense game. I want its entire interface to look significantly more professional, modern, polished, visually consistent, and premium.
+
+IMPORTANT: Do not create a new game. Do not change the original game concept or unnecessarily modify gameplay mechanics.
+
+Your primary responsibility is UI/UX redesign, visual improvements, layout corrections, responsive design, and interface integration.
+
+The previously selected nine features must also have properly designed interfaces:
+
+1. Boss Battle
+2. Endless Survival
+3. Emergency Repair
+4. Character Selection
+5. Special Ghost Abilities
+6. Ghost Collection Book
+7. Character Customization
+8. Daily Mission System
+9. Match History
+
+Do not add any other new features.
+
+1. OVERALL DESIGN DIRECTION
+
+Completely improve the visual identity of HAUNTED lili.
+
+Design direction:
+
+- Premium Horror Game UI.
+- Dark atmospheric interface.
+- Professional typography.
+- High-quality visual hierarchy.
+- Carefully balanced colors.
+- Clean and modern layouts.
+- Smooth screen transitions.
+- Subtle lighting and glow effects.
+- Consistent buttons, panels, icons, and cards.
+- High-quality character and enemy presentation.
+
+Use a consistent design system throughout the entire game.
+
+Suggested color direction:
+
+- Deep Black.
+- Dark Charcoal.
+- Dark Purple.
+- Muted Blood Red.
+- Soft White.
+- Subtle Gold for important rewards.
+- Controlled Neon Red or Purple for special indicators.
+
+Avoid excessive neon effects, unnecessary gradients, overly bright colors, and cluttered layouts.
+
+The game should feel like a professionally designed commercial horror game.
+
+2. MAIN MENU REDESIGN
+
+Completely redesign the existing Main Menu.
+
+Requirements:
+
+- Improve the HAUNTED lili logo presentation.
+- Create a visually attractive background.
+- Improve the placement and spacing of menu elements.
+- Make the main game modes visually distinct.
+- Improve button shapes, typography, icons, and animations.
+- Make the Shop and Settings interface consistent with the main menu.
+- Improve Player Information presentation.
+- Display existing player level and currency clearly.
+- Improve the overall screen composition.
+
+The Main Menu must look clean, premium, and immediately recognizable.
+
+Do not overcrowd the screen with unnecessary information.
+
+3. GAMEPLAY HUD REDESIGN
+
+This is one of the most important parts of the UI upgrade.
+
+Completely polish the existing Gameplay HUD.
+
+Fix:
+
+- Overlapping UI elements.
+- Poor spacing.
+- Small or unreadable text.
+- Poor icon visibility.
+- Inconsistent button sizes.
+- Confusing information placement.
+- Poor contrast.
+- Unnecessary visual clutter.
+
+Improve the presentation of:
+
+- Player Information.
+- Gold and Energy.
+- Current Wave.
+- Countdown.
+- Enemy Information.
+- Health Bars.
+- Bed Information.
+- Door Health.
+- Turret Status.
+- Ability Buttons.
+- Upgrade Information.
+
+All important information should be readable without distracting players from the actual gameplay.
+
+Ensure the HUD works properly on different Android screen sizes and aspect ratios.
+
+4. UPGRADE PANEL REDESIGN
+
+Redesign the existing Bed, Door, and Turret upgrade interfaces.
+
+Requirements:
+
+- Compact and professional layout.
+- Clear upgrade icons.
+- Current Level and Next Level.
+- Current Statistics.
+- Upgrade Cost.
+- Upgrade Button.
+- Clear disabled and available states.
+- Smooth opening and closing animations.
+
+The panel must not cover too much of the gameplay area.
+
+Improve the information hierarchy so players can quickly understand what they are upgrading.
+
+Do not modify the actual upgrade calculations or mechanics.
+
+5. SHOP AND CUSTOMIZATION UI
+
+Redesign the existing Shop interface.
+
+Improve:
+
+- Item Cards.
+- Skin Preview.
+- Theme Preview.
+- Tool Presentation.
+- Item Prices.
+- Purchase Buttons.
+- Owned Status.
+- Equipped Status.
+- Selected Item Highlight.
+
+Create a larger and clearer character preview area.
+
+The Character Customization interface should follow the same visual language as the Shop.
+
+Make character appearance previews attractive and easy to inspect.
+
+Do not create a duplicate Shop or purchasing system.
+
+6. CHARACTER SELECTION UI
+
+Create a premium Character Selection screen for the selected Character Selection feature.
+
+Design requirements:
+
+- Large character preview.
+- Character selection cards.
+- Character name.
+- Character description.
+- Character statistics.
+- Special ability information.
+- Locked and unlocked indicators.
+- Selected character indicator.
+- Clear selection and confirmation buttons.
+
+The selected character should be visually highlighted.
+
+Use smooth character preview transitions.
+
+Keep the interface consistent with the overall HAUNTED lili design.
+
+7. BOSS BATTLE UI
+
+Design a dedicated Boss Battle interface.
+
+Requirements:
+
+- Large and prominent Boss Health Bar.
+- Boss Name.
+- Boss Identity Indicator.
+- Boss Health Percentage.
+- Attack Warning Indicators.
+- Boss Status Information.
+- Damage Feedback.
+- Clear visual distinction between Boss Attacks and normal Ghost Attacks.
+
+The Boss Health Bar should be attractive but must not obstruct gameplay.
+
+Create a visually impressive Boss Encounter presentation using the existing game assets.
+
+8. ENDLESS SURVIVAL UI
+
+Design a dedicated Endless Survival interface.
+
+Display:
+
+- Current Wave.
+- Survival Time.
+- Current Score.
+- Player Health.
+- Important Survival Information.
+
+Create a polished End Game Results screen for Endless Survival.
+
+Show the player's best result and current result clearly.
+
+Use appropriate visual hierarchy without introducing unnecessary statistics.
+
+9. EMERGENCY REPAIR UI
+
+Create a clean Emergency Repair interface.
+
+Requirements:
+
+- Clear Repair Button.
+- Current Door Health.
+- Repair Amount.
+- Repair Cost.
+- Confirmation Feedback.
+- Insufficient Currency State.
+- Repair Success Animation.
+
+The interface should be compact and appear in an appropriate gameplay location.
+
+It must not block important gameplay information.
+
+10. SPECIAL GHOST ABILITIES UI
+
+Improve the visual presentation of special Ghost abilities.
+
+Requirements:
+
+- Clear ability indicators.
+- Ability activation animation.
+- Visual warning effects.
+- Cooldown or active-state indicators where applicable.
+- Clear differentiation between different Ghost abilities.
+
+Players should immediately understand when a Ghost activates a dangerous ability.
+
+Avoid excessive effects that reduce visibility.
+
+11. GHOST COLLECTION BOOK UI
+
+Create a premium supernatural archive-style interface.
+
+Requirements:
+
+- Organized Ghost Collection.
+- Large Ghost Artwork Preview.
+- Ghost Name.
+- Description.
+- Ability Information.
+- Weakness Information.
+- Discovered and Undiscovered States.
+- Collection Progress.
+
+Use a dark archive or supernatural research-book visual direction.
+
+Make the interface visually attractive, readable, and easy to navigate.
+
+Do not reveal undiscovered information.
+
+12. DAILY MISSION UI
+
+Design a professional Daily Mission screen.
+
+Requirements:
+
+- Mission Cards.
+- Mission Description.
+- Progress Indicator.
+- Completion Status.
+- Reward Information.
+- Claim Button.
+- Claimed State.
+- Clear visual distinction between incomplete and completed missions.
+
+Keep the layout organized and easy to understand.
+
+Use attractive but subtle reward animations.
+
+Do not change the actual mission logic.
+
+13. MATCH HISTORY UI
+
+Design a polished Match History interface.
+
+Requirements:
+
+- Organized Match Cards.
+- Game Mode.
+- Final Score.
+- Survival Time.
+- Highest Wave.
+- Ghosts Defeated.
+- Victory or Defeat Status.
+- Match Result Details.
+
+Use clear visual differences between Victory and Defeat.
+
+Provide a clean empty state when no match history exists.
+
+The interface must display actual saved match information.
+
+14. VICTORY AND DEFEAT SCREEN REDESIGN
+
+Redesign both Victory and Defeat screens.
+
+Requirements:
+
+- Large result title.
+- Clear score presentation.
+- Clean statistics layout.
+- Reward presentation.
+- Proper button alignment.
+- Professional background effects.
+- Smooth transitions.
+- Appropriate Victory and Defeat animations.
+
+Both screens should look polished and visually distinct.
+
+15. SETTINGS UI REDESIGN
+
+Improve the existing Settings screen.
+
+Use a clean categorized layout.
+
+Improve:
+
+- Music Control.
+- Sound Effects.
+- Graphics Settings.
+- FPS Settings.
+- Vibration.
+- Language.
+- Control Settings.
+
+Use proper switches, sliders, icons, labels, and spacing.
+
+Ensure every existing setting remains functional.
+
+16. TYPOGRAPHY AND ICON SYSTEM
+
+Establish a consistent typography system.
+
+Requirements:
+
+- Readable headings.
+- Consistent body text.
+- Proper font weights.
+- Consistent text sizes.
+- Proper contrast.
+- Clear numerical information.
+
+Use a consistent icon style throughout the game.
+
+Avoid mixing unrelated icon styles.
+
+All icons must be recognizable at mobile screen sizes.
+
+17. ANIMATION AND TRANSITIONS
+
+Improve the existing UI animations.
+
+Implement polished transitions for:
+
+- Main Menu Navigation.
+- Opening and Closing Panels.
+- Button Presses.
+- Character Selection.
+- Shop Navigation.
+- Mission Completion.
+- Reward Claiming.
+- Victory and Defeat Screens.
+- Boss Encounter Presentation.
+
+Animations should be smooth, lightweight, and consistent.
+
+Avoid excessive animation and unnecessary performance costs.
+
+18. MOBILE RESPONSIVE DESIGN
+
+The entire UI must be optimized for Android mobile devices.
+
+Test:
+
+- Small Screens.
+- Large Screens.
+- Different Aspect Ratios.
+- Safe Areas.
+- Touch Target Sizes.
+- Text Overflow.
+- Panel Alignment.
+- Button Accessibility.
+- Gameplay Visibility.
+
+No element should be clipped, overlapping, or positioned outside the screen.
+
+Maintain consistent quality across different device sizes.
+
+19. UI PERFORMANCE AND QUALITY
+
+Ensure that the upgraded UI does not negatively affect game performance.
+
+Requirements:
+
+- Avoid unnecessary UI re-rendering.
+- Optimize animations.
+- Avoid excessive visual effects.
+- Prevent memory leaks.
+- Optimize asset usage.
+- Maintain smooth gameplay.
+- Preserve existing game functionality.
+
+20. STRICT RULES
+
+These rules are mandatory:
+
+1. Do not create a new game.
+2. Do not add any feature outside the previously selected nine features.
+3. Do not add additional game modes.
+4. Do not change existing gameplay mechanics unnecessarily.
+5. Do not remove existing UI functionality.
+6. Do not create duplicate screens or systems.
+7. Do not use placeholder interfaces.
+8. Do not use fake statistics or fake player data.
+9. Do not leave non-functional buttons.
+10. Do not break existing game logic.
+11. Preserve the current project architecture.
+12. Reuse existing game assets wherever appropriate.
+13. Maintain the original HAUNTED lili identity.
+14. Focus on professional visual quality and usability.
+
+FINAL OBJECTIVE
+
+Transform the entire HAUNTED lili interface into a premium, polished, professional-quality horror tower defense game UI.
+
+Every screen should look like it belongs to the same professionally designed game.
+
+The Main Menu, Gameplay HUD, Shop, Upgrade Panels, Character Selection, Boss Battle, Endless Survival, Emergency Repair, Ghost Collection, Daily Missions, Match History, Victory, Defeat, and Settings interfaces must all follow one consistent design language.
+
+Analyze the existing project first, then implement the UI improvements directly into the existing source code.
+
+Do not simply provide design suggestions or screenshots. Actually implement the UI changes.
+
+After implementation, test all screens, buttons, interactions, responsive layouts, and existing functionality.
+
+Finally, provide a report listing the UI changes completed and any remaining issues.
+
+The priority is professional UI/UX improvement, not adding unrelated features or changing the original game mechanics.
+
+IMPORTANT — DEVELOPMENT ORDER AND PROJECT CONSISTENCY
+
+Treat these three instructions as three separate development phases, not as contradictory instructions.
+
+PHASE 1:
+First, inspect the existing source code and fix only verified bugs and existing problems. Do not add new features during this phase.
+
+PHASE 2:
+After completing Phase 1, implement exactly the nine selected features listed in the second prompt. Reuse existing game assets, characters, Ghost types, currency, rewards, and systems wherever possible. Do not create unnecessary duplicate systems.
+
+PHASE 3:
+After completing Phase 2, upgrade the complete UI/UX of the game, including all existing screens and the interfaces of the nine selected features.
+
+IMPORTANT CONSISTENCY RULES:
+
+- The restriction against adding new features in Phase 1 applies only to Phase 1.
+- The nine selected features are authorized only in Phase 2.
+- Phase 3 is strictly for UI/UX improvements and integration, not additional gameplay features.
+- Do not introduce any feature outside the nine selected features.
+- Do not create new Ghost types or Character assets unnecessarily. Reuse existing assets wherever possible.
+- Do not create duplicate currency, reward, shop, save, or mission systems.
+- Preserve existing player data and project architecture.
+- Complete and test each phase before proceeding to the next.
+- Never claim that a feature, bug fix, or test is complete unless it has actually been implemented and verified.
+
+FINAL REQUIREMENT:
+
+Maintain one consistent HAUNTED lili project throughout all three phases. Do not rebuild the game or replace the existing project with a new implementation.
